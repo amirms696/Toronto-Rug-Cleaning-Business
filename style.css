@@ -46,3 +46,11 @@ a:hover {
     background: #c9a96e;
     transform: translateY(-3px);
 }
+.logo {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
