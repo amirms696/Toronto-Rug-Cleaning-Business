@@ -1,39 +1,166 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Toronto Rug Cleaning</title>
+
+    <meta name="description"
+          content="Connect with Toronto Rug Cleaning. Visit our website, leave a Google review, follow us on Instagram or contact us.">
+
+    <meta name="theme-color" content="#0b1425">
+
+    <title>Toronto Rug Cleaning | Connect With Us</title>
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <script src="script.js" defer></script>
 </head>
 
 <body>
-    <img src="Toronto Rug Cleaning RC Logo.png" alt="Toronto Rug Cleaning" class="logo">
-    <h1>Toronto Rug Cleaning</h1>
 
-    <p>Connect with us!</p>
+    <main class="container">
 
-    <a href="http://torontorugcleaning.ca/"
-       target="_blank" rel="noopener noreferrer">
-        Visit Our Website
-    </a>
+        <header class="profile">
 
-    <a href="https://search.google.com/local/writereview?placeid=ChIJQzsGJ2vN1IkR684PTyRXTIg"
-       target="_blank" rel="noopener noreferrer">
-        Leave a Google Review
-    </a>
+            <img
+                src="Toronto Rug Cleaning RC Logo.png"
+                alt="Toronto Rug Cleaning"
+                class="logo">
 
-    <a href="https://www.instagram.com/torontorugcleaning.ca/"
-       target="_blank" rel="noopener noreferrer">
-        Follow Us on Instagram
-    </a>
+            <h1>Toronto Rug Cleaning</h1>
 
-    <a href="tel:+14164446784">
-        Call Us: (416) 444-6784
-    </a>
+            <p class="tagline">
+                PROFESSIONAL RUG CARE
+            </p>
 
-    <p>Thank you for supporting our business!</p>
+            <p class="description">
+                Connect with us and explore our services.
+            </p>
+
+        </header>
+
+        <div class="gold-divider"></div>
+
+        <nav class="links" aria-label="Business links">
+
+            <!-- Website -->
+
+            <a class="link-card"
+               href="http://torontorugcleaning.ca/"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-track="website">
+
+                <span class="icon website-icon">
+                    <i class="fa-solid fa-globe"></i>
+                </span>
+
+                <span class="link-text">
+                    <strong>Visit Our Website</strong>
+                    <small>Explore our professional services</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right arrow"></i>
+
+            </a>
+
+            <!-- Google Review -->
+
+            <a class="link-card"
+               href="https://search.google.com/local/writereview?placeid=ChIJQzsGJ2vN1IkR684PTyRXTIg"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-track="google_review">
+
+                <span class="icon google-icon">
+                    <i class="fa-brands fa-google"></i>
+                </span>
+
+                <span class="link-text">
+                    <strong>Leave a Google Review</strong>
+                    <small>Share your experience with us</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right arrow"></i>
+
+            </a>
+
+            <!-- Instagram -->
+
+            <a class="link-card"
+               href="https://www.instagram.com/torontorugcleaning.ca/"
+               target="_blank"
+               rel="noopener noreferrer"
+               data-track="instagram">
+
+                <span class="icon instagram-icon">
+                    <i class="fa-brands fa-instagram"></i>
+                </span>
+
+                <span class="link-text">
+                    <strong>Follow Us on Instagram</strong>
+                    <small>Discover our latest work</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right arrow"></i>
+
+            </a>
+
+            <!-- Phone -->
+
+            <a class="link-card"
+               href="tel:+14164446784"
+               data-track="phone">
+
+                <span class="icon phone-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </span>
+
+                <span class="link-text">
+                    <strong>Call Us</strong>
+                    <small>(416) 444-6784</small>
+                </span>
+
+                <i class="fa-solid fa-chevron-right arrow"></i>
+
+            </a>
+
+        </nav>
+
+        <!-- Share Button -->
+
+        <button type="button"
+                class="share-button"
+                id="shareButton">
+
+            <i class="fa-solid fa-share-nodes"></i>
+            Share Our Page
+
+        </button>
+
+        <p id="shareStatus" role="status"></p>
+
+        <footer>
+
+            <p class="thank-you">
+                Thank you for supporting our business!
+            </p>
+
+            <p class="copyright">
+                &copy; <span id="year">2027</span>
+                Toronto Rug Cleaning.
+                All Rights Reserved.
+            </p>
+
+        </footer>
+
+    </main>
 
 </body>
 </html>
